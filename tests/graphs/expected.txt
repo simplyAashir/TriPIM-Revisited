@@ -1,0 +1,9 @@
+# graph  expected_triangles (checked by tests/run_tests.sh)
+triangle 1
+k4 4
+k8 56
+wheel7 6
+k44_bipartite 0
+star10 0
+petersen 0
+random_200_p05 148
