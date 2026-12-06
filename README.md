@@ -135,7 +135,12 @@ Makefile
 
 ## Authors
 
-Muhammad Aashir Sheraz ([@simplyAashir](https://github.com/simplyAashir)) and Muhammad Yasir Suhail.
+* Muhammad Aashir Sheraz — [@simplyAashir](https://github.com/simplyAashir)
+* Muhammad Yasir Suhail — [@yasir0566](https://github.com/yasir0566)
+
+## License
+
+Released under the [MIT License](LICENSE).
 
 ## Acknowledgements
 
