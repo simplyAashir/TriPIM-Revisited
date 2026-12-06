@@ -67,6 +67,7 @@ bash run_all.sh test     # compile + every correctness test (~2-4 min)
 | `bash run_all.sh quick` | the same on smaller graphs, no SNAP | ~10 min |
 | `bash run_all.sh test` | compile + correctness tests only | ~2-4 min |
 | `bash run_all.sh demo` | compile + a 2-minute guided demo | ~2 min |
+| `bash scripts/profile.sh` | perf profile of the baseline vs our kernel (hotspot functions and source lines) | ~3-5 min |
 
 \* on an i7-13650HX. Options: `SKIP_SNAP=1`, `SKIP_GAP=1` (no network), `REPS=5`.
 
@@ -121,6 +122,7 @@ scripts/
   test_mpi.sh          MPI correctness suite
   check_authors_code.sh  builds and runs the original TriPIM CPU code and GAP, unchanged
   demo.sh              guided demo
+  profile.sh           perf profile: baseline hotspot vs our kernel
 tests/
   run_tests.sh, graphs/   small graphs with known triangle counts
 run_all.sh       one command for everything
